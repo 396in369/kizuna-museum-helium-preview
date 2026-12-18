@@ -1,0 +1,1003 @@
+{
+  "schema": "kizuna-world-manifest/0.1",
+  "schema_revision": "1.0",
+  "access": "read-only",
+  "world": {
+    "id": "kizuna-museum",
+    "title": "KIZUNA MUSEUM III — FLOATING ISLAND",
+    "project": "PLANET GENESIS Ω",
+    "candidate_branch": "museum-iii",
+    "public_url": "https://396in369.github.io/kizuna-museum/",
+    "engine": {
+      "name": "WORLD ENGINE Ω",
+      "version": "1.0.0",
+      "candidate_branch": "world-engine-1.0"
+    },
+    "spawn": {
+      "x": 0,
+      "z": 33.2,
+      "yaw": 0,
+      "pitch": 0.04
+    },
+    "views": [
+      "first",
+      "third",
+      "overview",
+      "free"
+    ]
+  },
+  "areas": [
+    {
+      "id": "exterior",
+      "entity_type": "area",
+      "code": "00 EXTERIOR",
+      "title": "FLOATING ISLAND ENTRANCE",
+      "area": "exterior",
+      "description": "浮遊島美術館の南側エントランス広場と外周庭園。",
+      "dotColor": "#49d5ff",
+      "theme": "exterior",
+      "spawn": {
+        "x": 0,
+        "z": 33.2,
+        "yaw": 0,
+        "pitch": 0.04
+      },
+      "sound_profile": "exterior",
+      "status": "active",
+      "commerce": null
+    },
+    {
+      "id": "origin-gate",
+      "entity_type": "area",
+      "code": "01 ORIGIN GATE",
+      "title": "Origin Gate",
+      "area": "origin-gate",
+      "description": "列柱と円形水庭・渡り橋を備えた美術館正面エントランスホール。",
+      "bounds": {
+        "minX": -10,
+        "maxX": 10,
+        "minZ": 13,
+        "maxZ": 25
+      },
+      "dotColor": "#49d5ff",
+      "theme": "light",
+      "spawn": {
+        "x": 0,
+        "z": 22.8,
+        "yaw": 0,
+        "pitch": 0.02
+      },
+      "sound_profile": "origin-gate",
+      "status": "active",
+      "commerce": null
+    },
+    {
+      "id": "dna369-hall",
+      "entity_type": "area",
+      "code": "02 DNA369 HALL",
+      "title": "DNA369 Hall",
+      "area": "dna369-hall",
+      "description": "円形天窓から光が降り注ぐ中央ロタンダ。象徴彫刻DNA369を安置。",
+      "bounds": {
+        "minX": -9,
+        "maxX": 9,
+        "minZ": -9,
+        "maxZ": 9
+      },
+      "dotColor": "#ffd166",
+      "theme": "light",
+      "spawn": {
+        "x": 0,
+        "z": 6.8,
+        "yaw": 0,
+        "pitch": 0.06
+      },
+      "sound_profile": "dna369-hall",
+      "status": "active",
+      "commerce": null
+    },
+    {
+      "id": "art-gallery",
+      "entity_type": "area",
+      "code": "03 ART GALLERY",
+      "title": "Art Gallery",
+      "area": "art-gallery",
+      "description": "西側のパノラマ窓と自然光に包まれた絵画展示ギャラリー。",
+      "bounds": {
+        "minX": -30,
+        "maxX": -14,
+        "minZ": -9,
+        "maxZ": 9
+      },
+      "dotColor": "#7ae582",
+      "theme": "light",
+      "spawn": {
+        "x": -16.2,
+        "z": 0,
+        "yaw": 1.5708,
+        "pitch": 0
+      },
+      "sound_profile": "art-gallery",
+      "status": "active",
+      "commerce": null
+    },
+    {
+      "id": "sound-of-life",
+      "entity_type": "area",
+      "code": "04 SOUND OF LIFE",
+      "title": "Sound of Life",
+      "area": "sound-of-life",
+      "description": "波形ライトと音楽パネルが共鳴するダーク・アコースティック展示室。",
+      "bounds": {
+        "minX": 14,
+        "maxX": 30,
+        "minZ": -9,
+        "maxZ": 9
+      },
+      "dotColor": "#c77dff",
+      "theme": "dark",
+      "spawn": {
+        "x": 16.5,
+        "z": 0,
+        "yaw": -1.5708,
+        "pitch": 0
+      },
+      "sound_profile": "sound-of-life",
+      "status": "active",
+      "commerce": null
+    },
+    {
+      "id": "beyond-reality",
+      "entity_type": "area",
+      "code": "05 BEYOND REALITY",
+      "title": "Beyond Reality",
+      "area": "beyond-reality",
+      "description": "宇宙窓と浮遊する黄金トーラス結び目を備えた北側展望空間。",
+      "bounds": {
+        "minX": -10,
+        "maxX": 10,
+        "minZ": -25,
+        "maxZ": -13
+      },
+      "dotColor": "#72efdd",
+      "theme": "cosmos",
+      "spawn": {
+        "x": 0,
+        "z": -15.2,
+        "yaw": 0,
+        "pitch": 0.05
+      },
+      "sound_profile": "beyond-reality",
+      "status": "active",
+      "commerce": null
+    },
+    {
+      "id": "sky-garden",
+      "entity_type": "area",
+      "code": "06 SKY GARDEN",
+      "title": "Sky Garden",
+      "area": "sky-garden",
+      "description": "東側プロムナード終端の円形テラス庭園（PLANET GENESIS phase 1）。",
+      "added_in": "MUSEUM III",
+      "center": {
+        "x": 33,
+        "z": 13
+      },
+      "radius": 4.2,
+      "dotColor": "#7ee2a8",
+      "theme": "exterior",
+      "spawn": {
+        "x": 31.2,
+        "z": 13,
+        "yaw": -1.5708,
+        "pitch": 0.02
+      },
+      "sound_profile": "sky-garden",
+      "status": "active",
+      "commerce": null
+    },
+    {
+      "id": "world-tree-sanctuary",
+      "entity_type": "area",
+      "code": "07 WORLD TREE",
+      "title": "World Tree Sanctuary",
+      "area": "world-tree-sanctuary",
+      "description": "東スカイブリッジの先、鏡面水盤と高さ約17.5mの象徴樹「KIZUNA 世界樹」を擁する浮遊聖域島。",
+      "added_in": "HELIUM EXPANSION",
+      "center": {
+        "x": 67,
+        "z": -2
+      },
+      "rx": 16,
+      "rz": 16,
+      "elevation": 0,
+      "dotColor": "#ffadc6",
+      "theme": "exterior",
+      "spawn": {
+        "x": 56.2,
+        "z": -2,
+        "yaw": -1.5708,
+        "pitch": 0.08
+      },
+      "sound_profile": "world-tree-sanctuary",
+      "status": "active",
+      "commerce": null
+    },
+    {
+      "id": "zen-cloister",
+      "entity_type": "area",
+      "code": "08 ZEN CLOISTER",
+      "title": "Zen Cloister",
+      "area": "zen-cloister",
+      "description": "西スカイブリッジの先、円相の月門と白川砂の枯山水・静寂亭を備えた東洋古典と現代の庭園島。",
+      "added_in": "HELIUM EXPANSION",
+      "center": {
+        "x": -66,
+        "z": -14
+      },
+      "rx": 15,
+      "rz": 13.5,
+      "elevation": 0,
+      "dotColor": "#f4a261",
+      "theme": "exterior",
+      "spawn": {
+        "x": -55.8,
+        "z": -14,
+        "yaw": 1.5708,
+        "pitch": 0.03
+      },
+      "sound_profile": "zen-cloister",
+      "status": "active",
+      "commerce": null
+    },
+    {
+      "id": "celestial-observatory",
+      "entity_type": "area",
+      "code": "09 OBSERVATORY",
+      "title": "Celestial Observatory",
+      "area": "celestial-observatory",
+      "description": "双翼のホライゾン橋で主島北側へ昇る標高1.6mの円形天文台島。星座盤床と巨大な三重渾天儀を安置。",
+      "added_in": "HELIUM EXPANSION",
+      "center": {
+        "x": 0,
+        "z": -64
+      },
+      "rx": 17.5,
+      "rz": 13.5,
+      "elevation": 1.6,
+      "dotColor": "#8ecae6",
+      "theme": "exterior",
+      "spawn": {
+        "x": 0,
+        "z": -55.2,
+        "yaw": 0,
+        "pitch": 0.1
+      },
+      "sound_profile": "celestial-observatory",
+      "status": "active",
+      "commerce": null
+    },
+    {
+      "id": "aurora-pavilion",
+      "entity_type": "area",
+      "code": "10 AURORA PAVILION",
+      "title": "Aurora Pavilion",
+      "area": "aurora-pavilion",
+      "description": "世界樹の聖域と星天の天文台を回遊結節する標高0.8mの鏡面水盤島。オーロラのヴェールと浮遊プリズムを展示。",
+      "added_in": "HELIUM EXPANSION",
+      "center": {
+        "x": 40,
+        "z": -42
+      },
+      "rx": 11.2,
+      "rz": 11.2,
+      "elevation": 0.8,
+      "dotColor": "#64dfdf",
+      "theme": "exterior",
+      "spawn": {
+        "x": 34.2,
+        "z": -42,
+        "yaw": -1.5708,
+        "pitch": 0.08
+      },
+      "sound_profile": "aurora-pavilion",
+      "status": "active",
+      "commerce": null
+    }
+  ],
+  "facilities": [
+    {
+      "id": "facility-entrance-plaza",
+      "entity_type": "facility",
+      "kind": "plaza",
+      "title": "South Entrance Plaza",
+      "area": "exterior",
+      "position": { "x": 0, "y": 0, "z": 33.2 },
+      "description": "美術館正面アーチへ続く南側エントランス広場。",
+      "status": "active",
+      "commerce": null
+    },
+    {
+      "id": "facility-origin-water-garden",
+      "entity_type": "facility",
+      "kind": "water-feature",
+      "title": "Origin Reflective Water Garden",
+      "area": "origin-gate",
+      "position": { "x": 0, "y": 0.16, "z": 19 },
+      "description": "トラバーチン渡り橋が架かる円形リフレクティング水庭。",
+      "status": "active",
+      "commerce": null
+    },
+    {
+      "id": "facility-dna369-basin",
+      "entity_type": "facility",
+      "kind": "water-feature",
+      "title": "DNA369 Skylight Water Basin",
+      "area": "dna369-hall",
+      "position": { "x": 0, "y": 0.34, "z": 0 },
+      "description": "円形天窓直下の水盤と中央モニュメント台座。",
+      "status": "active",
+      "commerce": null
+    },
+    {
+      "id": "facility-art-benches",
+      "entity_type": "facility",
+      "kind": "seating",
+      "title": "Art Gallery Viewing Benches",
+      "area": "art-gallery",
+      "position": { "x": -22, "y": 0.04, "z": 0 },
+      "description": "アートギャラリー中央に配置された鑑賞用木製ベンチ。",
+      "status": "active",
+      "commerce": null
+    },
+    {
+      "id": "facility-bamboo-grove",
+      "entity_type": "facility",
+      "kind": "garden",
+      "title": "Courtyard Bamboo Grove",
+      "area": "exterior",
+      "position": { "x": 11.5, "y": 0, "z": 21 },
+      "description": "初回フレーム後に遅延ロードされる美術館両翼の竹林。",
+      "status": "active",
+      "commerce": null
+    },
+    {
+      "id": "facility-sky-terrace",
+      "entity_type": "facility",
+      "kind": "terrace",
+      "title": "Sky Garden Observation Terrace",
+      "area": "sky-garden",
+      "position": { "x": 33, "y": 0.14, "z": 13 },
+      "description": "東側雲海を望む円形大理石テラスとパーゴラアーチ。",
+      "status": "active",
+      "commerce": null
+    },
+    {
+      "id": "facility-world-tree-basin",
+      "entity_type": "facility",
+      "kind": "water-feature",
+      "title": "World Tree Reflective Pool",
+      "area": "world-tree-sanctuary",
+      "position": { "x": 67, "y": 0.2, "z": -2 },
+      "description": "KIZUNA 世界樹と白い列柱リングを映す円形鏡面水盤。",
+      "status": "active",
+      "commerce": null
+    },
+    {
+      "id": "facility-zen-dry-garden",
+      "entity_type": "facility",
+      "kind": "garden",
+      "title": "Karesansui Raked Sand Garden",
+      "area": "zen-cloister",
+      "position": { "x": -64, "y": 0.05, "z": -14 },
+      "description": "同心円と流水の砂紋を描いた白川砂と三尊石組の枯山水庭園。",
+      "status": "active",
+      "commerce": null
+    },
+    {
+      "id": "facility-zen-tea-pavilion",
+      "entity_type": "facility",
+      "kind": "pavilion",
+      "title": "Seijaku-tei Contemplation Pavilion",
+      "area": "zen-cloister",
+      "position": { "x": -72, "y": 0.44, "z": -14 },
+      "description": "チーク縁側と障子風格子スクリーンを備えた水琴窟の静寂亭。",
+      "status": "active",
+      "commerce": null
+    },
+    {
+      "id": "facility-observatory-deck",
+      "entity_type": "facility",
+      "kind": "terrace",
+      "title": "Celestial Star Chart Deck",
+      "area": "celestial-observatory",
+      "position": { "x": 0, "y": 1.6, "z": -64 },
+      "description": "星座盤モザイク床と10本の白いソーラーリブが包む360°展望デッキ。",
+      "status": "active",
+      "commerce": null
+    },
+    {
+      "id": "facility-aurora-pool",
+      "entity_type": "facility",
+      "kind": "water-feature",
+      "title": "Aurora Infinity Mirror Basin",
+      "area": "aurora-pavilion",
+      "position": { "x": 40, "y": 0.88, "z": -42 },
+      "description": "十字大理石ウォークウェイが浮かぶインフィニティ鏡面水盤。",
+      "status": "active",
+      "commerce": null
+    },
+    {
+      "id": "facility-skybridge-network",
+      "entity_type": "facility",
+      "kind": "bridge",
+      "title": "Inter-Island Glass Skybridges",
+      "area": "exterior",
+      "position": { "x": 45, "y": 0.4, "z": -2 },
+      "description": "主島と新4聖域島を結ぶ全6本の強化ガラス＆白大理石の空中渡り橋群。",
+      "status": "active",
+      "commerce": null
+    }
+  ],
+  "exhibits": [
+    {
+      "id": "art-01",
+      "entity_type": "exhibit",
+      "kind": "image",
+      "title": "KIZUNA ARCHIVE I — Origin Light",
+      "area": "art-gallery",
+      "work_id": "work-art-01",
+      "description": "浮遊島美術館の記憶と光の起源を映すコレクション第1作。",
+      "status": "active",
+      "commerce": null
+    },
+    {
+      "id": "art-02",
+      "entity_type": "exhibit",
+      "kind": "image",
+      "title": "KIZUNA ARCHIVE II — Resonance",
+      "area": "art-gallery",
+      "work_id": "work-art-02",
+      "description": "異なる次元と意識が共鳴し合う瞬間を捉えた第2作。",
+      "status": "active",
+      "commerce": null
+    },
+    {
+      "id": "art-03",
+      "entity_type": "exhibit",
+      "kind": "image",
+      "title": "KIZUNA ARCHIVE III — Horizon",
+      "area": "art-gallery",
+      "work_id": "work-art-03",
+      "description": "雲海の彼方に広がる地平線と静寂を表現した第3作。",
+      "status": "active",
+      "commerce": null
+    },
+    {
+      "id": "art-04",
+      "entity_type": "exhibit",
+      "kind": "image",
+      "title": "KIZUNA ARCHIVE IV — Transcendence",
+      "area": "art-gallery",
+      "work_id": "work-art-04",
+      "description": "時空を超えた絆と生命の循環を象徴する第4作。",
+      "status": "active",
+      "commerce": null
+    },
+    {
+      "id": "music-matrix",
+      "entity_type": "exhibit",
+      "kind": "music",
+      "title": "△Matrix High",
+      "area": "sound-of-life",
+      "work_id": "work-music-matrix",
+      "description": "幾何学的なビートと高次元のシンセシスが交差するサウンド作品。",
+      "status": "active",
+      "commerce": null
+    },
+    {
+      "id": "music-gedatsu",
+      "entity_type": "exhibit",
+      "kind": "music",
+      "title": "解脱",
+      "area": "sound-of-life",
+      "work_id": "work-music-gedatsu",
+      "description": "静寂と解放の響きが溶け合うメディテーティブなサウンド作品。",
+      "status": "active",
+      "commerce": null
+    },
+    {
+      "id": "music-gravity",
+      "entity_type": "exhibit",
+      "kind": "music",
+      "title": "Love is Gravity",
+      "area": "sound-of-life",
+      "work_id": "work-music-gravity",
+      "description": "愛と絆の普遍性を描く深淵な低音と旋律のサウンド作品。",
+      "status": "active",
+      "commerce": null
+    },
+    {
+      "id": "music-element",
+      "entity_type": "exhibit",
+      "kind": "music",
+      "title": "Element",
+      "area": "sound-of-life",
+      "work_id": "work-music-element",
+      "description": "水・風・光・大地の根源的なエレメントを音像化したサウンド作品。",
+      "status": "active",
+      "commerce": null
+    },
+    {
+      "id": "dna369-sculpture",
+      "entity_type": "exhibit",
+      "kind": "sculpture",
+      "title": "DNA369 — Double Helix Monument",
+      "area": "dna369-hall",
+      "work_id": "work-dna369-sculpture",
+      "description": "円形天窓の光と水盤の中央に佇む高さ約5mの二重螺旋彫刻。",
+      "status": "active",
+      "commerce": null
+    },
+    {
+      "id": "beyond-knot",
+      "entity_type": "exhibit",
+      "kind": "sculpture",
+      "title": "Beyond Reality — Golden Torus Knot",
+      "area": "beyond-reality",
+      "work_id": "work-beyond-knot",
+      "description": "黒曜石の床の上を浮遊する黄金のトーラス結び目彫刻。",
+      "status": "active",
+      "commerce": null
+    },
+    {
+      "id": "sky-garden-ring",
+      "entity_type": "exhibit",
+      "kind": "sculpture",
+      "title": "Sky Garden — Levitating Horizon Ring",
+      "area": "sky-garden",
+      "work_id": "work-sky-garden-ring",
+      "description": "東側テラスの水盤上空に浮遊する黄金のリングモニュメント。",
+      "status": "active",
+      "commerce": null
+    },
+    {
+      "id": "world-tree-monument",
+      "entity_type": "exhibit",
+      "kind": "sculpture",
+      "title": "Tree of Reconnection — KIZUNA 世界樹",
+      "area": "world-tree-sanctuary",
+      "work_id": "work-world-tree-monument",
+      "description": "東の聖域島中央・鏡面水盤から天へ伸びる高さ約17.5mの象徴樹。",
+      "status": "active",
+      "commerce": null
+    },
+    {
+      "id": "reconnection-seed",
+      "entity_type": "exhibit",
+      "kind": "sculpture",
+      "title": "Seed of Reconnection — 再結合の結晶",
+      "area": "world-tree-sanctuary",
+      "work_id": "work-reconnection-seed",
+      "description": "世界樹の根元に寄り添う多面体の光の結晶彫刻。",
+      "status": "active",
+      "commerce": null
+    },
+    {
+      "id": "zen-moon-gate",
+      "entity_type": "exhibit",
+      "kind": "architecture",
+      "title": "Moon Gate of Ensō — 円相の月門",
+      "area": "zen-cloister",
+      "work_id": "work-zen-moon-gate",
+      "description": "白漆喰壁に金縁の円を切り抜いた、通り抜け可能な現代的月門。",
+      "status": "active",
+      "commerce": null
+    },
+    {
+      "id": "zen-water-bell",
+      "entity_type": "exhibit",
+      "kind": "sculpture",
+      "title": "Suikinkutsu Basin — 水琴の響",
+      "area": "zen-cloister",
+      "work_id": "work-zen-water-bell",
+      "description": "静寂亭中央に置かれた青磁と波紋の音響水盤。",
+      "status": "active",
+      "commerce": null
+    },
+    {
+      "id": "celestial-armillary",
+      "entity_type": "exhibit",
+      "kind": "sculpture",
+      "title": "Celestial Armillary — 星天の渾天儀",
+      "area": "celestial-observatory",
+      "work_id": "work-celestial-armillary",
+      "description": "北の円形天文台中央上空で回転する三重軸の巨大天球儀彫刻。",
+      "status": "active",
+      "commerce": null
+    },
+    {
+      "id": "star-chart-monolith",
+      "entity_type": "exhibit",
+      "kind": "installation",
+      "title": "Genesis Star Chart — 星図の刻",
+      "area": "celestial-observatory",
+      "work_id": "work-star-chart-monolith",
+      "description": "北端インフィニティデッキに佇むガラスの星座図モノリス。",
+      "status": "active",
+      "commerce": null
+    },
+    {
+      "id": "aurora-prism",
+      "entity_type": "exhibit",
+      "kind": "sculpture",
+      "title": "Aurora Resonance Prism — 宙光の共鳴体",
+      "area": "aurora-pavilion",
+      "work_id": "work-aurora-prism",
+      "description": "鏡面インフィニティ水盤の中央で浮遊する透明プリズム彫刻。",
+      "status": "active",
+      "commerce": null
+    },
+    {
+      "id": "aurora-veil-art",
+      "entity_type": "exhibit",
+      "kind": "installation",
+      "title": "Ethereal Horizon Veil — 光のヴェール",
+      "area": "aurora-pavilion",
+      "work_id": "work-aurora-veil-art",
+      "description": "鏡水亭の上空に揺らめく3層のプロシージャルGLSLオーロラ作品。",
+      "status": "active",
+      "commerce": null
+    }
+  ],
+  "works": [
+    {
+      "id": "work-art-01",
+      "entity_type": "work",
+      "kind": "visual-art",
+      "title": "KIZUNA ARCHIVE I — Origin Light",
+      "creator": "KIZUNA COLLECTION",
+      "area": "art-gallery",
+      "exhibit_id": "art-01",
+      "description": "浮遊島美術館コレクション第1作。",
+      "status": "exhibited",
+      "commerce": null
+    },
+    {
+      "id": "work-art-02",
+      "entity_type": "work",
+      "kind": "visual-art",
+      "title": "KIZUNA ARCHIVE II — Resonance",
+      "creator": "KIZUNA COLLECTION",
+      "area": "art-gallery",
+      "exhibit_id": "art-02",
+      "description": "浮遊島美術館コレクション第2作。",
+      "status": "exhibited",
+      "commerce": null
+    },
+    {
+      "id": "work-art-03",
+      "entity_type": "work",
+      "kind": "visual-art",
+      "title": "KIZUNA ARCHIVE III — Horizon",
+      "creator": "KIZUNA COLLECTION",
+      "area": "art-gallery",
+      "exhibit_id": "art-03",
+      "description": "浮遊島美術館コレクション第3作。",
+      "status": "exhibited",
+      "commerce": null
+    },
+    {
+      "id": "work-art-04",
+      "entity_type": "work",
+      "kind": "visual-art",
+      "title": "KIZUNA ARCHIVE IV — Transcendence",
+      "creator": "KIZUNA COLLECTION",
+      "area": "art-gallery",
+      "exhibit_id": "art-04",
+      "description": "浮遊島美術館コレクション第4作。",
+      "status": "exhibited",
+      "commerce": null
+    },
+    {
+      "id": "work-music-matrix",
+      "entity_type": "work",
+      "kind": "music",
+      "title": "△Matrix High",
+      "creator": "DNA369 / WalT･ransHumaN",
+      "area": "sound-of-life",
+      "exhibit_id": "music-matrix",
+      "description": "Sound of Life 展示トラック 01。",
+      "status": "exhibited",
+      "commerce": null
+    },
+    {
+      "id": "work-music-gedatsu",
+      "entity_type": "work",
+      "kind": "music",
+      "title": "解脱",
+      "creator": "DNA369 / WalT･ransHumaN",
+      "area": "sound-of-life",
+      "exhibit_id": "music-gedatsu",
+      "description": "Sound of Life 展示トラック 02。",
+      "status": "exhibited",
+      "commerce": null
+    },
+    {
+      "id": "work-music-gravity",
+      "entity_type": "work",
+      "kind": "music",
+      "title": "Love is Gravity",
+      "creator": "DNA369 / WalT･ransHumaN",
+      "area": "sound-of-life",
+      "exhibit_id": "music-gravity",
+      "description": "Sound of Life 展示トラック 03。",
+      "status": "exhibited",
+      "commerce": null
+    },
+    {
+      "id": "work-music-element",
+      "entity_type": "work",
+      "kind": "music",
+      "title": "Element",
+      "creator": "DNA369 / WalT･ransHumaN",
+      "area": "sound-of-life",
+      "exhibit_id": "music-element",
+      "description": "Sound of Life 展示トラック 04。",
+      "status": "exhibited",
+      "commerce": null
+    },
+    {
+      "id": "work-dna369-sculpture",
+      "entity_type": "work",
+      "kind": "sculpture",
+      "title": "DNA369 — Double Helix Monument",
+      "creator": "KIZUNA MUSEUM II CENTERPIECE",
+      "area": "dna369-hall",
+      "exhibit_id": "dna369-sculpture",
+      "description": "DNA369 ホール中央の二重螺旋モニュメント彫刻。",
+      "status": "exhibited",
+      "commerce": null
+    },
+    {
+      "id": "work-beyond-knot",
+      "entity_type": "work",
+      "kind": "sculpture",
+      "title": "Beyond Reality — Golden Torus Knot",
+      "creator": "KIZUNA PROCEDURAL SCULPTURE",
+      "area": "beyond-reality",
+      "exhibit_id": "beyond-knot",
+      "description": "Beyond Reality 展望空間の黄金トーラス結び目彫刻。",
+      "status": "exhibited",
+      "commerce": null
+    },
+    {
+      "id": "work-sky-garden-ring",
+      "entity_type": "work",
+      "kind": "sculpture",
+      "title": "Sky Garden — Levitating Horizon Ring",
+      "creator": "PLANET GENESIS PHASE 1",
+      "area": "sky-garden",
+      "exhibit_id": "sky-garden-ring",
+      "description": "Sky Garden 水盤上空の黄金浮遊リング。",
+      "status": "exhibited",
+      "commerce": null
+    },
+    {
+      "id": "work-world-tree-monument",
+      "entity_type": "work",
+      "kind": "sculpture",
+      "title": "Tree of Reconnection — KIZUNA 世界樹",
+      "creator": "KIZUNA HELIUM EXPANSION",
+      "area": "world-tree-sanctuary",
+      "exhibit_id": "world-tree-monument",
+      "description": "高さ約17.5mの螺旋幹と桜桃・新緑・金の光冠を持つ象徴樹。",
+      "status": "exhibited",
+      "commerce": null
+    },
+    {
+      "id": "work-reconnection-seed",
+      "entity_type": "work",
+      "kind": "sculpture",
+      "title": "Seed of Reconnection — 再結合の結晶",
+      "creator": "KIZUNA HELIUM EXPANSION",
+      "area": "world-tree-sanctuary",
+      "exhibit_id": "reconnection-seed",
+      "description": "黄金二重環を伴う樹下の浮遊結晶彫刻。",
+      "status": "exhibited",
+      "commerce": null
+    },
+    {
+      "id": "work-zen-moon-gate",
+      "entity_type": "work",
+      "kind": "architecture",
+      "title": "Moon Gate of Ensō — 円相の月門",
+      "creator": "KIZUNA HELIUM EXPANSION",
+      "area": "zen-cloister",
+      "exhibit_id": "zen-moon-gate",
+      "description": "枯山水と静寂亭を額縁のように切り取る金縁の円形門。",
+      "status": "exhibited",
+      "commerce": null
+    },
+    {
+      "id": "work-zen-water-bell",
+      "entity_type": "work",
+      "kind": "sculpture",
+      "title": "Suikinkutsu Basin — 水琴の響",
+      "creator": "KIZUNA HELIUM EXPANSION",
+      "area": "zen-cloister",
+      "exhibit_id": "zen-water-bell",
+      "description": "静寂亭中央の水琴窟イメージの波紋水盤。",
+      "status": "exhibited",
+      "commerce": null
+    },
+    {
+      "id": "work-celestial-armillary",
+      "entity_type": "work",
+      "kind": "sculpture",
+      "title": "Celestial Armillary — 星天の渾天儀",
+      "creator": "KIZUNA HELIUM EXPANSION",
+      "area": "celestial-observatory",
+      "exhibit_id": "celestial-armillary",
+      "description": "標高1.6mの円形天文台中央に回転する三重軸渾天儀。",
+      "status": "exhibited",
+      "commerce": null
+    },
+    {
+      "id": "work-star-chart-monolith",
+      "entity_type": "work",
+      "kind": "installation",
+      "title": "Genesis Star Chart — 星図の刻",
+      "creator": "KIZUNA HELIUM EXPANSION",
+      "area": "celestial-observatory",
+      "exhibit_id": "star-chart-monolith",
+      "description": "星座盤を図像化した北端インフィニティデッキのガラス碑。",
+      "status": "exhibited",
+      "commerce": null
+    },
+    {
+      "id": "work-aurora-prism",
+      "entity_type": "work",
+      "kind": "sculpture",
+      "title": "Aurora Resonance Prism — 宙光の共鳴体",
+      "creator": "KIZUNA HELIUM EXPANSION",
+      "area": "aurora-pavilion",
+      "exhibit_id": "aurora-prism",
+      "description": "鏡面水盤の中央で浮遊する透明クリスタルプリズム。",
+      "status": "exhibited",
+      "commerce": null
+    },
+    {
+      "id": "work-aurora-veil-art",
+      "entity_type": "work",
+      "kind": "installation",
+      "title": "Ethereal Horizon Veil — 光のヴェール",
+      "creator": "KIZUNA HELIUM EXPANSION",
+      "area": "aurora-pavilion",
+      "exhibit_id": "aurora-veil-art",
+      "description": "鏡水亭上空に揺らめく3層のオーロラ状シェーダー作品。",
+      "status": "exhibited",
+      "commerce": null
+    }
+  ],
+  "products": [],
+  "connections": {
+    "protocol": "kizuna-world-connection/0.1",
+    "read_only": true,
+    "portals": [],
+    "neighbors": [],
+    "note": "Read-only extension slot for linking sibling worlds via public static manifest URLs."
+  },
+  "capabilities": {
+    "camera": [
+      "first",
+      "third",
+      "overview",
+      "free",
+      "smoothed-transition",
+      "posture-preserved",
+      "third-person-avatar",
+      "free-drag-pinch-wheel-pan"
+    ],
+    "movement": [
+      "wasd",
+      "arrows",
+      "shift-run",
+      "dynamic-left-touch-joystick",
+      "joystick-walk-to-run",
+      "right-touch-drag-look",
+      "multi-touch",
+      "sensitivity-setting"
+    ],
+    "ui": [
+      "hud-toggle-appreciation-mode",
+      "fullscreen-when-supported",
+      "safe-area-insets",
+      "first-visit-guide-once",
+      "settings-panel-gear",
+      "minimal-hud"
+    ],
+    "navigation": {
+      "current_area": "data-driven from WORLD_MANIFEST.areas",
+      "return_to_entrance": "world.spawn",
+      "area_teleport": "safe spawn coordinates per area id"
+    },
+    "graphics": {
+      "presets": [
+        "auto",
+        "low",
+        "medium",
+        "high"
+      ],
+      "auto_adaptive": "fps-driven DPR (1.0-1.75) and camera far / fog density steps",
+      "low_detail_culling": "hides non-essential decorative instanced meshes only",
+      "initial_compressed_target_mb": 5,
+      "total_asset_budget_mb": 200,
+      "initial_target_is_hard_gate": false,
+      "target_is_absolute": false
+    },
+    "sound": {
+      "engine": "WebAudio procedural (user-gesture start only, no autoplay)",
+      "bgm": "procedural ambient BGM (placeholder)",
+      "environment_noise": "procedural wind & water subtle noise (toggleable)",
+      "area_profiles": "area-id to acoustic/timbre parameter map extension base",
+      "controls": [
+        "bgm-toggle",
+        "volume-slider",
+        "mute",
+        "env-sound-toggle"
+      ],
+      "background": "auto-attenuate and suspend on hidden tab"
+    },
+    "memory": {
+      "storage": "localStorage",
+      "key": "kizuna-world-memory",
+      "version": 2,
+      "stores": [
+        "player position/yaw/pitch",
+        "camera view mode",
+        "sensitivity",
+        "graphics quality",
+        "volume/mute/envSound",
+        "hud visibility"
+      ],
+      "restore": "fallback to safe world.spawn if colliding or outside island",
+      "reset": "settings panel reset button"
+    },
+    "agent_interface": {
+      "access": "read-only",
+      "discovery": "GET world-manifest.json",
+      "common_collections": [
+        "areas",
+        "facilities",
+        "exhibits",
+        "works",
+        "products"
+      ],
+      "connections_slot": "connections",
+      "runtime_state": "window.KIZUNA_WORLD_ENGINE (getState, getAreas, getManifestIndex, getEntityById)",
+      "write_api": null,
+      "payments": null,
+      "personal_data": null
+    }
+  },
+  "agent_interface_design": {
+    "discovery": "GET world-manifest.json (static, cacheable, read-only)",
+    "schema_versioning": "stable ids across areas/facilities/exhibits/works/products; additive fields only within 0.x",
+    "interoperability_hypothesis": "other worlds publish the same v0.1 entity schema and connect via read-only public URLs in connections.portals",
+    "purchase_flow_hypothesis": "agent discovers work/product -> presents to human -> human approves externally (no checkout or write API in this world)",
+    "write_api": null,
+    "transactions": null,
+    "secrets": null
+  },
+  "performance_budget": {
+    "constraint_source": "2026-12-13 update: total world asset budget 200MB provisional; former SPEC-II 5MB was a design target, not a hard gate; lazy-load initial transfer as needed; real platform limits still apply",
+    "deferred_assets": [
+      "assets/bamboo.js"
+    ],
+    "initial_compressed_target_mb": 5,
+    "total_asset_budget_mb": 200,
+    "initial_target_is_hard_gate": false
+  },
+  "note": "Read-only WORLD ENGINE Ω 1.0 manifest for PLANET GENESIS phase 1 + HELIUM EXPANSION (11 areas, 12 facilities, 19 exhibits/works, 6 inter-island skybridges). No personal data, no credentials, no payment or write API."
+}
